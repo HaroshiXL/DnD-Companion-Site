@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helper Goblin - D&amp;D Companion</title>
+<style>
+    body { font-family: Arial, sans-serif; background: #FBF6EE; color: #241A14; margin: 0; padding: 0; }
+    h1, h2 { font-family: Georgia, serif; font-weight: normal; }
+
+    /* Navbar */
+    nav { display: flex; flex-wrap: wrap; background: #fff; border-bottom: 1px solid #E8DDCB; box-shadow: 0 2px 8px rgba(50,35,25,.045); }
+    nav a { padding: 16px 22px; font-size: 17px; color: #49342A; text-decoration: none; }
+    nav a:hover { background: #F3EDE4; }
+    nav a.active { color: #8B2635; font-weight: bold; border-bottom: 3px solid #8B2635; }
+    nav a:focus-visible { outline: 2px solid #8B2635; outline-offset: -2px; }
+
+    main { max-width: 960px; margin: 0 auto; padding: 24px; }
+
+    /* Hero */
+    h1 { font-size: 48px; text-align: center; margin: 24px 0 20px; color: #8B2635; }
+    .card { background: #fff; border: 1px solid #E8DDCB; border-radius: 8px; padding: 24px 28px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(50,35,25,.045); }
+    .intro p { font-size: 16px; line-height: 1.7; margin: 0 0 16px; }
+    .intro p:last-child { margin-bottom: 0; }
+    .intro p.lead { font-size: 19px; }
+
+    /* Team */
+    h2.section-title { font-size: 27px; color: #8B2635; margin: 32px 0 16px; }
+    .team { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .member { display: flex; align-items: center; gap: 18px; margin: 0; }
+    .member img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; border: 1px solid #E8DDCB; flex-shrink: 0; }
+    .member h3 { font-family: Georgia, serif; font-weight: normal; font-size: 21px; color: #49342A; margin: 0 0 4px; }
+    .member p { color: #6A5A4A; font-size: 14px; line-height: 1.5; margin: 0; }
+
+    @media (max-width: 550px) {
+      main { padding: 14px; }
+      h1 { font-size: 36px; }
+      .card { padding: 18px 16px; }
+      nav a { padding: 12px 14px; font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+  <nav>
+    <a href="../html/index.html" class="active">Home</a>
+    <a href="../html/rules.html">Rules</a>
+    <a href="../html/spells.html">Spells</a>
+    <a href="../html/dice.html">Dice Roller</a>
+  </nav>
+
+<main>
+    <h1>Helper Goblin</h1>
+
+    <section class="card intro">
+      <p class="lead">Level up your D&amp;D 5.5e sessions with the ultimate player companion web app. In this application, we offer many aids to help speed up your gameplay experience.</p>
+      <p>Right now, the content we offer includes the entire 5.5e Basic Rules under SRD 5.2.1. This covers all the basic rules a player may need in a standard game. These rules span from weapon masteries to adventuring gear and even conditions.</p>
+      <p>There is also the list of spells. Dungeons &amp; Dragons is known for its plethora of spells, so it was only right to add those first. Every spell under SRD 5.2.1 is currently on our website.</p>
+      <p>Lastly, we provide a dice roller in case players wish to roll digitally if they don't have physical dice, or if someone wishes to test their luck.</p>
+    </section>
+
+    <h2 class="section-title">The team</h2>
+    <div class="team">
+      <article class="card member">
+        <img src="../pictures/Filmoure.png" alt="Kendel Franklin">
+        <div>
+          <h3>Kendel Franklin</h3>
+          <p>For aiding with the spell search and developing the dice roller along with its functions such as karmic dice.</p>
+        </div>
+      </article>
+
+      <article class="card member">
+        <img src="../pictures/Jacob.png" alt="Jacob Markward">
+        <div>
+          <h3>Jacob Markward</h3>
+          <p>For developing the rules section of the webpage in accordance to SRD 5.2.1 and working with the HTML of the webpage.</p>
+        </div>
+      </article>
+
+      <article class="card member">
+        <img src="../pictures/Lavardo.png" alt="Lavardo Miller">
+        <div>
+          <h3>Lavardo Miller</h3>
+          <p>For developing our database schema, seed data, and spell search indexing.</p>
+        </div>
+      </article>
+
+      <article class="card member">
+        <img src="../pictures/GmKuro.png" alt="Tyler Pridgen">
+        <div>
+          <h3>Tyler Pridgen</h3>
+          <p>For assiting with the development of our HTML on the webpage as well as assisting with functions of the dice roller.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+</body></html>
