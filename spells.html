@@ -151,7 +151,9 @@
       // + loadSpells(): List<Spell>
       async loadSpells() {
         const response = await fetch(this.#filePath);
-        if (!response.ok) throw new Error('File not found');
+        if (!response.ok) {
+          throw new Error(`Could not load ${this.#filePath}: HTTP ${response.status} ${response.statusText}`);
+        }
         const data = await response.json();
         return data.map(item => new Spell(item));
       }
@@ -198,7 +200,8 @@
             this.showEmptyState('No spells found. Try another spell or class.');
           }
         } catch (error) {
-          this.showEmptyState('Could not load spells.json');
+          console.error('Spell search failed:', error);
+          this.showEmptyState('Could not complete the spell search. Please try again.');
         }
       }
 
