@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rules - D&amp;D Companion</title>
   <style>
-    body { font-family: Arial, sans-serif; background: #FBF6EE; color: #241A14; margin: 0; padding: 24px; }
+    body { font-family: Arial, sans-serif; background: #FBF6EE; color: #241A14; margin: 0; padding: 0px; }
+    main { padding: 24px; }
     h1 { font-family: Georgia, serif; font-weight: normal; }
     #search { box-sizing: border-box; width: 100%; max-width: 420px; padding: 10px; font-size: 16px; border: 1px solid #CBB89A; border-radius: 6px; }
     #count { color: #6A5A4A; margin: 10px 0; }
@@ -13,6 +14,14 @@
     .rule h2 { font-family: Georgia, serif; font-size: 22px; color: #8B2635; margin: 0 0 6px; }
     .subtitle { color: #6A5A4A; font-size: 14px; font-style: italic; margin: 0 0 14px; }
     .details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 20px; margin-bottom: 18px; font-size: 14px; line-height: 1.5; }
+    
+    /* Navbar */
+    nav { display: flex; flex-wrap: wrap; background: #fff; border-bottom: 1px solid #E8DDCB; box-shadow: 0 2px 8px rgba(50,35,25,.045); }
+    nav a { padding: 16px 22px; font-size: 17px; color: #49342A; text-decoration: none; }
+    nav a:hover { background: #F3EDE4; }
+    nav a.active { color: #8B2635; font-weight: bold; border-bottom: 3px solid #8B2635; }
+    nav a:focus-visible { outline: 2px solid #8B2635; outline-offset: -2px; }
+
     .details p { margin: 0; }
     .details strong { color: #49342A; }
     .desc { font-size: 15px; line-height: 1.65; }
@@ -26,7 +35,7 @@
     .desc tr:nth-child(even) { background: #FBF6EE; }
     .desc .table-wrap { overflow-x: auto; max-width: 100%; }
     .higher-level { margin-top: 16px; border-top: 1px solid #E8DDCB; padding-top: 12px; font-size: 14px; line-height: 1.6; }
-    /* D&D-inspired reading layout: clear sections and real tables */
+
     .rule { max-width: 960px; padding: 24px 28px; box-shadow: 0 2px 8px rgba(50,35,25,.045); }
     .rule h2 { font-size: 27px; margin-bottom: 4px; }
     .subtitle { font-size: 15px; margin-bottom: 22px; }
@@ -49,9 +58,19 @@
   
     .desc td:first-child { white-space: normal; }
     .desc p:last-child { margin-bottom: 0; }
+
+    
   </style>
 </head>
 <body>
+  <!-- Navbar -->
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../html/rules.html" class="active">Rules</a>
+    <a href="../html/spells.html">Spells</a>
+    <a href="../html/dice.html">Dice Roller</a>
+  </nav>
+  <main>
   <h1>Rules Glossary</h1>
   <input id="search" type="search" placeholder="Search rules by name or keyword..." aria-label="Search rules by name or keyword">
   <p id="count" aria-live="polite"></p>
@@ -205,5 +224,6 @@
     const screen = new RuleEntry(search);
     screen.onSearch('');  // show all rules when the page opens
   </script>
+</main>
 </body>
 </html>
