@@ -1,223 +1,98 @@
-<html lang="en"><head><title>DND stuff homepage</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://www.w3schools.com/w3css/6/w3.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helper Goblin - D&amp;D Companion</title>
 <style>
-body,h1,h2,h3,h4,h5,h6 {font-family:"Lato",sans-serif}
-.w3-bar,h1,button {font-family:"Montserrat",sans-serif}
-.fa-anchor,.fa-coffee {font-size:200px}
-.w3-red, body { background-color: #DC143C !important; }
-.user-table { margin: 24px auto; max-width: 800px; }
-.user-table td { text-align: left; vertical-align: middle; padding: 10px; }    
-</style>
+    body { font-family: Arial, sans-serif; background: #FBF6EE; color: #241A14; margin: 0; padding: 0; }
+    h1, h2 { font-family: Georgia, serif; font-weight: normal; }
 
-</head><body>
+    /* Navbar */
+    nav { display: flex; flex-wrap: wrap; background: #fff; border-bottom: 1px solid #E8DDCB; box-shadow: 0 2px 8px rgba(50,35,25,.045); }
+    nav a { padding: 16px 22px; font-size: 17px; color: #49342A; text-decoration: none; }
+    nav a:hover { background: #F3EDE4; }
+    nav a.active { color: #8B2635; font-weight: bold; border-bottom: 3px solid #8B2635; }
+    nav a:focus-visible { outline: 2px solid #8B2635; outline-offset: -2px; }
+
+    main { max-width: 960px; margin: 0 auto; padding: 24px; }
+
+    /* Hero */
+    h1 { font-size: 48px; text-align: center; margin: 24px 0 20px; color: #8B2635; }
+    .card { background: #fff; border: 1px solid #E8DDCB; border-radius: 8px; padding: 24px 28px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(50,35,25,.045); }
+    .intro p { font-size: 16px; line-height: 1.7; margin: 0 0 16px; }
+    .intro p:last-child { margin-bottom: 0; }
+    .intro p.lead { font-size: 19px; }
+
+    /* Team */
+    h2.section-title { font-size: 27px; color: #8B2635; margin: 32px 0 16px; }
+    .team { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .member { display: flex; align-items: center; gap: 18px; margin: 0; }
+    .member img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; border: 1px solid #E8DDCB; flex-shrink: 0; }
+    .member h3 { font-family: Georgia, serif; font-weight: normal; font-size: 21px; color: #49342A; margin: 0 0 4px; }
+    .member p { color: #6A5A4A; font-size: 14px; line-height: 1.5; margin: 0; }
+
+    @media (max-width: 550px) {
+      main { padding: 14px; }
+      h1 { font-size: 36px; }
+      .card { padding: 18px 16px; }
+      nav a { padding: 12px 14px; font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
 
 <!-- Navbar -->
-<div class="w3-top">
-
-  <nav class="w3-flex w3-red w3-card w3-large">
-
-    <a href="./index.html" class="w3-button w3-padding-large w3-white">
-    Home
-    </a>
-
-    <a href="./rules.html" class="w3-button w3-hide-small w3-padding-large w3-hover-white">
-    Rules
-    </a>
-
-    <a href="./spells.html" class="w3-button w3-hide-small w3-padding-large w3-hover-white">
-    Spells
-    </a>
-
-    <a href="./dice.html" class="w3-button w3-hide-small w3-padding-large w3-hover-white">
-    Dice Roller
-    </a>
-
-
-    <button class="w3-button w3-hide-medium w3-hide-large w3-padding-large w3-hover-white w3-red" style="margin-left:auto" onclick="myFunction()" title="Toggle Navigation Menu">
-      <i class="fa fa-bars"></i>
-    </button>
-
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="html/rules.html">Rules</a>
+    <a href="html/spells.html">Spells</a>
+    <a href="html/dice.html">Dice Roller</a>
   </nav>
 
-  <!-- Navbar on small screens -->
-  <div id="navDemo" class="w3-bar-block w3-white w3-hide w3-hide-large w3-hide-medium w3-large">
+<main>
+    <h1>Helper Goblin</h1>
 
-    <a href="./index.html" class="w3-bar-item w3-button w3-padding-large">Home</a>
-    <a href="./spellsPage.html" class="w3-bar-item w3-button w3-padding-large">Spells</a>
-    <a href="./rules.html" class="w3-bar-item w3-button w3-padding-large">Rules</a>
-    <a href="./fuck.html" class="w3-bar-item w3-button w3-padding-large">FUck</a>
+    <section class="card intro">
+      <p class="lead">Level up your D&amp;D 5.5e sessions with the ultimate player companion web app. In this application, we offer many aids to help speed up your gameplay experience.</p>
+      <p>Right now, the content we offer includes the entire 5.5e Basic Rules under SRD 5.2.1. This covers all the basic rules a player may need in a standard game. These rules span from weapon masteries to adventuring gear and even conditions.</p>
+      <p>There is also the list of spells. Dungeons &amp; Dragons is known for its plethora of spells, so it was only right to add those first. Every spell under SRD 5.2.1 is currently on our website.</p>
+      <p>Lastly, we provide a dice roller in case players wish to roll digitally if they don't have physical dice, or if someone wishes to test their luck.</p>
+    </section>
 
-  </div>
+    <h2 class="section-title">The team</h2>
+    <div class="team">
+      <article class="card member">
+        <img src="pictures/Filmoure.png" alt="Kendel Franklin">
+        <div>
+          <h3>Kendel Franklin</h3>
+          <p>For aiding with the spell search and developing the dice roller along with its functions such as karmic dice.</p>
+        </div>
+      </article>
 
-</div>
+      <article class="card member">
+        <img src="pictures/Jacob.png" alt="Jacob Markward">
+        <div>
+          <h3>Jacob Markward</h3>
+          <p>For developing the rules section of the webpage in accordance to SRD 5.2.1 and working with the HTML of the webpage.</p>
+        </div>
+      </article>
 
-<!-- Header -->
-<header class="w3-container w3-red w3-center" style="padding:128px 0px">
+      <article class="card member">
+        <img src="pictures/Lavardo.png" alt="Lavardo Miller">
+        <div>
+          <h3>Lavardo Miller</h3>
+          <p>For developing our database schema, seed data, and spell search indexing.</p>
+        </div>
+      </article>
 
-  <h1 class="w3-margin w3-jumbo">Helper Goblin</h1>
-
-  <div class="w3-white w3-padding-64">
-  <div class="w3-content w3-text-black" style="max-width:800px; padding:0 16px;">
-    
-    <p class="w3-xlarge">Level up your D&amp;D 5.5e sessions with the ultimate player companion web app. In this application, we offer many aids to help speed up your gameplay experience.</p>
-    
-    <p class="w3-large">Right now, the content we offer includes the entire 5.5e Basic Rules under SRD 5.2.1. This covers all the basic rules a player may need in a standard game. These rules span from weapon masteries to adventuring gear and even conditions.</p>
-    
-    <p class="w3-large">There is also the list of spells. Dungeons &amp; Dragons is known for its plethora of spells, so it was only right to add those first. Every spell under SRD 5.2.1 is currently on our website.</p>
-    
-    <p class="w3-large">Lastly, we provide a dice roller in case players wish to roll digitally if they don't have physical dice, or if someone wishes to test their luck.</p>
-    
-  </div>
-</div>
-
-   
-
-  <table class="user-table">
-<tbody><tr>
-<td><img src="Filmoure.png" class="img-circle" style="width:100px;height:100px;" alt="default_avatar"></td>
-<td>
-<h2 id="toc0"><span>Kendel Franklin</span></h2>
-<p><span class="text-muted">For aiding with the spell search and developing the dice roller along with its functions such as karmic dice.</span></p>
-</td>
-</tr>
-<tr>
-<td><img src="Jacob.png" class="img-circle" style="width:100px;height:100px;" alt="default_avatar"></td>
-<td>
-<h2 id="toc1"><span>Jacob Markward</span></h2>
-<p><span class="text-muted">For developing the rules section of the webpage in accordance to SRD 5.2.1 and working with the HTML of the webpage.</span></p>
-</td>
-</tr>
-<tr>
-<td><img src="Lavardo.png" class="img-circle" style="width:100px;height:100px;" alt="default_avatar"></td>
-<td>
-<h2 id="toc2"><span>Lavardo Miller</span></h2>
-<p><span class="text-muted">For developing our database schema, seed data, and spell search indexing.</a></span></p>
-</td>
-</tr>
-<tr>
-<td><img src="GmKuro.png" class="img-circle" style="width:100px;height:100px;" alt="default_avatar"></td>
-<td>
-<h2 id="toc3"><span>Tyler Pridgen</span></h2>
-<p><span class="text-muted">For assiting with the development of our HTML on the webpage as well as assisting with functions of the dice roller.</a></span></p>
-</td>
-</tr>
-</tbody></table></header>
-
- 
-
-
-
-<!-- First Section
-<section class="w3-container w3-padding-64">
-
-  <div class="w3-content w3-grid"
-  style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px;align-items:center">
-
-    <div>
-
-      <h1>We probably do not need this stuff</h1>
-
-      <h5 class="w3-padding-32">
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-      sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-      Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
-      nisi ut aliquip ex ea commodo consequat.
-      </h5>
-
-      <p class="w3-text-grey">
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-      sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-      Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
-      nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat
-      cupidatat non proident, sunt in culpa qui officia deserunt mollit anim
-      id est laborum consectetur adipiscing elit, sed do eiusmod tempor
-      incididunt ut labore et dolore magna aliqua.
-      </p>
-
+      <article class="card member">
+        <img src="pictures/GmKuro.png" alt="Tyler Pridgen">
+        <div>
+          <h3>Tyler Pridgen</h3>
+          <p>For assiting with the development of our HTML on the webpage as well as assisting with functions of the dice roller.</p>
+        </div>
+      </article>
     </div>
-
-    <div class="w3-center">
-      <i class="fa fa-anchor w3-padding-64 w3-text-red"></i>
-    </div>
-
-  </div>
-
-</section>
-
-Second Section
-<section class="w3-container w3-light-grey w3-padding-64">
-
-  <div class="w3-content w3-grid"
-  style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px;align-items:center">
-
-    <div class="w3-center">
-      <i class="fa fa-coffee w3-padding-64 w3-text-red"></i>
-    </div>
-
-    <div>
-
-      <h1>This shit is extra</h1>
-
-      <h5 class="w3-padding-32">
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-      sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-      Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
-      nisi ut aliquip ex ea commodo consequat.
-      </h5>
-
-      <p class="w3-text-grey">
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-      sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-      Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
-      nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat
-      cupidatat non proident, sunt in culpa qui officia deserunt mollit anim
-      id est laborum consectetur adipiscing elit, sed do eiusmod tempor
-      incididunt ut labore et dolore magna aliqua.
-      </p>
-
-    </div>
-
-  </div>
-
-</section>
-
-Quote
-<div class="w3-container w3-black w3-center w3-opacity w3-padding-64">
-  <h1 class="w3-margin w3-xlarge">Quote of the day: live life</h1>
-</div>
-
-Footer
-<footer class="w3-container w3-padding-64 w3-center w3-opacity">
-
-  <div class="w3-xlarge w3-padding-32">
-    <i class="fa fa-facebook-official w3-hover-opacity"></i>
-    <i class="fa fa-instagram w3-hover-opacity"></i>
-    <i class="fa fa-snapchat w3-hover-opacity"></i>
-    <i class="fa fa-pinterest-p w3-hover-opacity"></i>
-    <i class="fa fa-twitter w3-hover-opacity"></i>
-    <i class="fa fa-linkedin w3-hover-opacity"></i>
-  </div>
-
-  <p>
-  Powered by
-  <a href="https://www.w3schools.com/w3css/default.asp"
-  target="_blank">w3.css</a>
-  </p>
-
-</footer>
-
-<script>
-const mobileMenu = document.getElementById("navDemo");
-
-function myFunction() {
-  mobileMenu.classList.toggle("w3-show");
-}
-</script>
--->
-
+  </main>
 </body></html>
