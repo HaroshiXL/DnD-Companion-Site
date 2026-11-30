@@ -1,0 +1,240 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="5fruiSnV0LBcQ3KegVa4" name="Page-1">
+    <mxGraphModel dx="3085" dy="1231" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="1800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="spell" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;" value="Spell (FR1, FR3)" vertex="1">
+          <mxGeometry height="356" width="320" x="10" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c104" parent="spell" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="- spellID: int&#10;- rulesetID: int&#10;- name: String&#10;- level: int&#10;- school: String&#10;- castingTime: String&#10;- spellRange: String&#10;- components: String&#10;- duration: String&#10;- description: String&#10;- higherLevel: String&#10;- concentration: boolean&#10;- classes: String&#10;- descriptionHtml: String" vertex="1">
+          <mxGeometry height="260" width="320" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c105" parent="spell" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;" value="" vertex="1">
+          <mxGeometry height="8" width="320" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="c106" parent="spell" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="+ getDetails(): String&#10;+ matchesKeyword(keyword: String): boolean&#10;- escape(value: String): String" vertex="1">
+          <mxGeometry height="62" width="320" y="294" as="geometry" />
+        </mxCell>
+        <mxCell id="search" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;" value="SpellSearch (FR1, FR3)" vertex="1">
+          <mxGeometry height="122" width="360" x="50" y="528" as="geometry" />
+        </mxCell>
+        <mxCell id="c110" parent="search" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="- spells: List&lt;Spell&gt;&#10;- store: SpellStorage" vertex="1">
+          <mxGeometry height="44" width="360" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c111" parent="search" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;" value="" vertex="1">
+          <mxGeometry height="8" width="360" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c112" parent="search" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="+ searchByKeyword(keyword: String): List&lt;Spell&gt;" vertex="1">
+          <mxGeometry height="44" width="360" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="app" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;" value="Application&#10;javafx.application" vertex="1">
+          <mxGeometry height="68" width="240" x="480" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="c113" parent="app" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="" vertex="1">
+          <mxGeometry height="8" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c114" parent="app" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;" value="" vertex="1">
+          <mxGeometry height="8" width="240" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="c115" parent="app" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="" vertex="1">
+          <mxGeometry height="26" width="240" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="dice" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;" value="DiceRoller (FR2)" vertex="1">
+          <mxGeometry height="428" width="320" x="830" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="c116" parent="dice" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="~ karmicDice: int&#10;~ karmicCheck: CheckBox&#10;~ dice: ArrayList&lt;Die&gt;&#10;~ checkBoxes: ArrayList&lt;CheckBox&gt;&#10;~ labels: ArrayList&lt;Label&gt;&#10;~ diceFields: ArrayList&lt;TextField&gt;&#10;~ diceBoxes: ArrayList&lt;HBox&gt;&#10;~ hboxes: ArrayList&lt;HBox&gt;&#10;~ pane: VBox&#10;~ modBox: HBox&#10;~ rollReset: HBox&#10;~ modLabel: Label&#10;~ modField: TextField&#10;~ totalLabel: Label&#10;~ totalField: TextField&#10;~ rollsArea: TextArea" vertex="1">
+          <mxGeometry height="296" width="320" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c117" parent="dice" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;" value="" vertex="1">
+          <mxGeometry height="8" width="320" y="322" as="geometry" />
+        </mxCell>
+        <mxCell id="c118" parent="dice" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;html=1;" value="+ start(primaryStage: Stage): void&lt;br&gt;&lt;u&gt;+ main(args: String[]): void&lt;/u&gt;&lt;br&gt;+ rollDice(): void&lt;br&gt;- refreshRows(): void&lt;br&gt;- parseField(tf: TextField): int" vertex="1">
+          <mxGeometry height="98" width="320" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="die" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;" value="Die (FR2)" vertex="1">
+          <mxGeometry height="158" width="260" x="510" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="c119" parent="die" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="- sides: int&#10;- random: Random" vertex="1">
+          <mxGeometry height="44" width="260" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c120" parent="die" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;" value="" vertex="1">
+          <mxGeometry height="8" width="260" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c121" parent="die" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="+ Die(sides: int)&#10;+ getSides(): int&#10;+ roll(): int&#10;+ karmicRoll(): int" vertex="1">
+          <mxGeometry height="80" width="260" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="screen" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;" value="SpellEntry (FR1, FR3)" vertex="1">
+          <mxGeometry height="140" width="330" x="-440" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="c122" parent="screen" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="- keyword: String&#10;- search: SpellSearch" vertex="1">
+          <mxGeometry height="44" width="330" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c123" parent="screen" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;" value="" vertex="1">
+          <mxGeometry height="8" width="330" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c124" parent="screen" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="+ onSearch(keyword: String): void&#10;+ showResults(spells: List&lt;Spell&gt;): void&#10;+ showEmptyState(message: String): void" vertex="1">
+          <mxGeometry height="62" width="330" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="store" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;" value="SpellStorage (FR1, FR3)" vertex="1">
+          <mxGeometry height="86" width="320" x="130" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="c125" parent="store" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="- filePath: String" vertex="1">
+          <mxGeometry height="26" width="320" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c126" parent="store" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;" value="" vertex="1">
+          <mxGeometry height="8" width="320" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="c127" parent="store" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="+ loadSpells(): List&lt;Spell&gt;" vertex="1">
+          <mxGeometry height="26" width="320" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c128" edge="1" parent="1" source="screen" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endSize=12;startSize=14;endArrow=open;endFill=0;exitX=1;exitY=0.4;entryX=0;entryY=0.5;" target="search" value="uses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c129" connectable="0" parent="c128" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.8" as="geometry">
+            <mxPoint y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c130" connectable="0" parent="c128" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.8" as="geometry">
+            <mxPoint y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c131" edge="1" parent="1" source="search" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endSize=12;startSize=14;endArrow=open;endFill=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="store" value="reads">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c132" connectable="0" parent="c131" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.8" as="geometry">
+            <mxPoint y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c133" connectable="0" parent="c131" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.8" as="geometry">
+            <mxPoint y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c140" edge="1" parent="1" source="search" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endSize=12;startSize=14;startArrow=diamondThin;startFill=0;endArrow=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="spell" value="holds">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c141" connectable="0" parent="c140" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.8" as="geometry">
+            <mxPoint y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c142" connectable="0" parent="c140" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.8" as="geometry">
+            <mxPoint y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c143" edge="1" parent="1" source="dice" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endSize=12;startSize=14;startArrow=diamondThin;startFill=1;endArrow=none;exitX=0;exitY=0.8;entryX=1;entryY=0.5;" target="die" value="has">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c144" connectable="0" parent="c143" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.8" as="geometry">
+            <mxPoint y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c145" connectable="0" parent="c143" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;" value="1..*" vertex="1">
+          <mxGeometry relative="1" x="0.8" as="geometry">
+            <mxPoint y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c146" edge="1" parent="1" source="dice" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endSize=12;startSize=14;endArrow=block;endFill=0;endSize=14;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="app" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;" value="FR1 = search spell by keyword&lt;br&gt;FR2 = roll dice and log result&lt;br&gt;FR3 = list spells by class name&lt;br&gt;FR4 = search rules by keyword" vertex="1">
+          <mxGeometry height="80" width="260" x="-510" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="rule" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;" value="Rule (FR4)" vertex="1">
+          <mxGeometry height="212" width="360" x="40" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_0" parent="rule" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="- ruleID: int&#10;- rulesetID: int&#10;- name: String&#10;- sourcePage: int&#10;- description: String&#10;- descriptionHtml: String" vertex="1">
+          <mxGeometry height="116" width="360" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_1" parent="rule" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;" value="" vertex="1">
+          <mxGeometry height="8" width="360" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_2" parent="rule" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="+ getDetails(): String&#10;+ matchesKeyword(keyword: String): boolean&#10;- escape(value: String): String" vertex="1">
+          <mxGeometry height="62" width="360" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_screen" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;" value="RuleEntry (FR4)" vertex="1">
+          <mxGeometry height="140" width="330" x="-460" y="952" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_screen_0" parent="rule_screen" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="- keyword: String&#10;- search: RuleSearch" vertex="1">
+          <mxGeometry height="44" width="330" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_screen_1" parent="rule_screen" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;" value="" vertex="1">
+          <mxGeometry height="8" width="330" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_screen_2" parent="rule_screen" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="+ onSearch(keyword: String): void&#10;+ showResults(rules: List&lt;Rule&gt;): void&#10;+ showEmptyState(message: String): void" vertex="1">
+          <mxGeometry height="62" width="330" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_search" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;" value="RuleSearch (FR4)" vertex="1">
+          <mxGeometry height="104" width="360" x="100" y="1130" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_search_0" parent="rule_search" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="- rules: List&lt;Rule&gt;&#10;- store: RuleStorage" vertex="1">
+          <mxGeometry height="44" width="360" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_search_1" parent="rule_search" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;" value="" vertex="1">
+          <mxGeometry height="8" width="360" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_search_2" parent="rule_search" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="+ searchByKeyword(keyword: String): List&lt;Rule&gt;" vertex="1">
+          <mxGeometry height="26" width="360" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_store" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;" value="RuleStorage (FR4)" vertex="1">
+          <mxGeometry height="86" width="360" x="570" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_store_0" parent="rule_store" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="- filePath: String" vertex="1">
+          <mxGeometry height="26" width="360" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_store_1" parent="rule_store" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;rotatable=0;" value="" vertex="1">
+          <mxGeometry height="8" width="360" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_store_2" parent="rule_store" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;overflow=hidden;rotatable=0;" value="+ loadRules(): List&lt;Rule&gt;" vertex="1">
+          <mxGeometry height="26" width="360" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_c128" edge="1" parent="1" source="rule_screen" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endSize=12;startSize=14;endArrow=open;endFill=0;exitX=1;exitY=0.4;entryX=0;entryY=0.5;" target="rule_search" value="uses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_c129" connectable="0" parent="rule_c128" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.8" as="geometry">
+            <mxPoint y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rule_c130" connectable="0" parent="rule_c128" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.8" as="geometry">
+            <mxPoint y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rule_c131" edge="1" parent="1" source="rule_search" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endSize=12;startSize=14;endArrow=open;endFill=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="rule_store" value="reads">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_c132" connectable="0" parent="rule_c131" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.8" as="geometry">
+            <mxPoint y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rule_c133" connectable="0" parent="rule_c131" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.8" as="geometry">
+            <mxPoint y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rule_c140" edge="1" parent="1" source="rule_search" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endSize=12;startSize=14;startArrow=diamondThin;startFill=0;endArrow=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="rule" value="holds">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_c141" connectable="0" parent="rule_c140" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.8" as="geometry">
+            <mxPoint y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rule_c142" connectable="0" parent="rule_c140" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=top;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.8" as="geometry">
+            <mxPoint y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
